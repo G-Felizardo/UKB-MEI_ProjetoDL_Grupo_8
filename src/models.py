@@ -7,10 +7,15 @@ Rules respected for the from-scratch section:
 PyTorch section implements DNN, LSTM and a Transformer encoder.
 """
 
-import re, json, random, pickle
+import re
+import json
+import random 
+import pickle
 from pathlib import Path
 import numpy as np
 import pandas as pd
+
+
 
 SEED = 42
 random.seed(SEED)
