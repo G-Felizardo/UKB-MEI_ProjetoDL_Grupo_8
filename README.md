@@ -18,10 +18,6 @@ Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunci
 O ficheiro original contém **100 exemplos**. Após normalização dos rótulos:
 - Human: 20.712
 - AI : 16.563
-- Comprimento: 100–123 palavras
-- Média: ~114 palavras
-- Duplicados de texto: 0
-
 O intervalo de comprimento é especialmente compatível com a descrição da validação externa do docente (100–120 palavras), mas o dataset continua pequeno para conclusões fortes de generalização.
 
 ## Conformidade com as regras
