@@ -13,9 +13,10 @@ INTEGRANTES:
 Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunciado do trabalho prático.
 
 ## Dataset recebido
-O ficheiro original contém **52.492**. Após normalização dos rótulos:
+O ficheiro original contém **52.492**. Após normalização e eliminação dos duplicados:
 - Human: 20.712
 - AI : 16.563
+- Total : 37.275
 
 ## Conformidade com as regras
 ### Implementação própria
