@@ -9,7 +9,7 @@ INTEGRANTES:
 ## AI vs Human Text Detection — Trabalho de Aprendizagem Profunda
 
   1. Enunciado: [Enunciado_Trabalho.pdf](https://github.com/user-attachments/files/31832144/Enunciado_Trabalho.pdf)
-  2. DataSet: [dataset_complete.csv](https://github.com/user-attachments/files/31833068/dataset_complete.csv)
+  2. DataSet: [dataset_externo.csv](https://github.com/user-attachments/files/31833068/dataset_externo.csv)
 
 ## Objetivo
 Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunciado do trabalho prático.
@@ -18,8 +18,6 @@ Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunci
 O ficheiro original contém **100 exemplos**. Após normalização dos rótulos:
 - Human: 20.712
 - AI : 16.563
-
-## O intervalo de comprimento é especialmente compatível com a descrição da validação externa do docente (100–120 palavras), mas o dataset continua pequeno para conclusões fortes de generalização.
 
 ## Conformidade com as regras
 ### Implementação própria
