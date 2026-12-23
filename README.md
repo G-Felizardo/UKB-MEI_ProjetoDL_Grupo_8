@@ -7,15 +7,13 @@ INTEGRANTES:
   3. Edilson Junqueira C. Canõma - jaguasj@gmail.com
 
 ## AI vs Human Text Detection — Trabalho de Aprendizagem Profunda
-
   1. Enunciado: [Enunciado_Trabalho.pdf](https://github.com/user-attachments/files/31832144/Enunciado_Trabalho.pdf)
-  2. DataSet: [dataset_externo.csv](https://github.com/user-attachments/files/31833068/dataset_externo.csv)
 
 ## Objetivo
 Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunciado do trabalho prático.
 
 ## Dataset recebido
-O ficheiro original contém **100 exemplos**. Após normalização dos rótulos:
+O ficheiro original contém **52.492**. Após normalização dos rótulos:
 - Human: 20.712
 - AI : 16.563
 
