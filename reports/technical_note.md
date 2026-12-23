@@ -5,8 +5,8 @@ O ficheiro recebido é um CSV separado por ponto e vírgula (`;`) com as colunas
 Foram encontrados 100 exemplos. Os rótulos aparecem como `Human`, `AI` e uma ocorrência de `Ai`; esta última foi normalizada para `ai`.
 
 Distribuição final:
-- Human: 51
-- AI: 49
+- Human: 20.712
+- AI : 16.563
 
 Não foram encontrados textos duplicados. O número de palavras varia de 100 a 123, com média de 114.24. 
 

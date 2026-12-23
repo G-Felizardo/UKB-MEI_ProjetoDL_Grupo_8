@@ -16,8 +16,8 @@ Classificar textos em inglês em duas classes: `human` e `ai`, seguindo o enunci
 
 ## Dataset recebido
 O ficheiro original contém **100 exemplos**. Após normalização dos rótulos:
-- Human: 51
-- AI: 49
+- Human: 20.712
+- AI : 16.563
 - Comprimento: 100–123 palavras
 - Média: ~114 palavras
 - Duplicados de texto: 0
